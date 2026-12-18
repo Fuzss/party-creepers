@@ -1,6 +1,6 @@
 package fuzs.partycreepers.common.data.tags;
 
-import fuzs.partycreepers.common.init.ModRegistry;
+import fuzs.partycreepers.common.init.ModTags;
 import fuzs.puzzleslib.common.api.data.v3.core.DataProviderContext;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagsProvider;
 import net.minecraft.core.HolderLookup;
@@ -16,7 +16,7 @@ public class ModEntityTypeTagsProvider extends AbstractTagsProvider<EntityType<?
 
     @Override
     public void addTags(HolderLookup.Provider provider) {
-        this.tag(ModRegistry.EXPLOSIVE_CREEPERS_ENTITY_TYPE_TAG)
+        this.tag(ModTags.EntityTypes.EXPLOSIVE_CREEPERS_ENTITY_TYPE_TAG)
                 .add(EntityTypeIds.CREEPER)
                 .addOptionalTag("c:creepers");
     }
